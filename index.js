@@ -1,1 +1,1 @@
-console.log("This is the register feature")
+console.log("logout")
